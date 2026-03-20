@@ -1,0 +1,132 @@
+/* Global reset for this component */
+*{
+  box-sizing: border-box;
+}
+
+/* Weather card */
+.card{
+  background: skyblue;
+  text-align:center;
+  padding:20px;
+  border-radius:16px;
+  width:100%;
+  max-width:420px;
+  margin-top:20px;
+  box-shadow:0 6px 18px rgba(0,0,0,0.2);
+  color:white;
+  overflow:hidden;
+}
+
+.card img{
+  width:80px;
+}
+
+/* Location section */
+.location{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:6px;
+  margin-bottom:10px;
+}
+
+.location-icon{
+  font-size:18px;
+}
+
+.location-text{
+  font-size:22px;
+  font-weight:bold;
+}
+
+/* Hourly forecast container */
+.hourly{
+  display:flex;
+  gap:14px;
+  margin-top:12px;
+  padding-bottom:5px;
+  overflow-x:auto;
+  width:100%;
+}
+
+/* Custom scrollbar */
+.hourly::-webkit-scrollbar{
+  height:6px;
+}
+
+.hourly::-webkit-scrollbar-thumb{
+  background:rgba(0,0,0,0.3);
+  border-radius:10px;
+}
+
+/* Hour forecast card */
+.hour-card{
+  background:rgb(184,181,181);
+  color:black;
+  padding:12px 10px;
+  border-radius:12px;
+  min-width:70px;
+  text-align:center;
+  box-shadow:0 3px 8px rgba(0,0,0,0.15);
+}
+
+.hour-card p{
+  margin:4px 0;
+  font-size:14px;
+}
+
+.hour-card img{
+  width:40px;
+}
+
+/* Daily forecast container */
+.daily{
+  display:flex;
+  gap:10px;
+  margin-top:10px;
+  width:100%;
+  overflow-x:auto;
+}
+
+/* Daily forecast card */
+.day-card{
+  background:rgb(184,181,181);
+  color:black;
+  padding:10px;
+  border-radius:12px;
+  text-align:center;
+  min-width:70px;
+  box-shadow:0 3px 8px rgba(0,0,0,0.15);
+}
+
+.day-card img{
+  width:35px;
+}
+
+/* Mobile responsive adjustments */
+@media (max-width:480px){
+
+  .card{
+    padding:16px;
+  }
+
+  .location-text{
+    font-size:18px;
+  }
+
+  .hour-card{
+    min-width:65px;
+    padding:8px;
+  }
+
+  .day-card{
+    min-width:65px;
+    padding:8px;
+  }
+
+  .hour-card img,
+  .day-card img{
+    width:30px;
+  }
+
+}
